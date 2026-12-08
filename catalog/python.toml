@@ -1,0 +1,34 @@
+[[rules]]
+targets = ["linux.apt"]
+order = 15
+environments = ["native"]
+
+[rules.methods.apt]
+packages = ["python3"]
+source_kind = "default"
+
+[[rules]]
+targets = ["linux.dnf"]
+order = 15
+environments = ["native"]
+
+[rules.methods.dnf]
+packages = ["python3"]
+source_kind = "default"
+
+[[rules]]
+targets = ["linux.pacman"]
+order = 15
+environments = ["native"]
+
+[rules.methods.pacman]
+packages = ["python"]
+source_kind = "default"
+
+[[rules]]
+targets = ["macos"]
+order = 20
+
+[rules.methods.brew]
+packages = ["python@3.14"]
+source_kind = "default"

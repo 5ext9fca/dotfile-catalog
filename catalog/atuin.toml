@@ -1,0 +1,35 @@
+[[rules]]
+targets = ["linux.apt"]
+order = 40
+
+[rules.methods.cargo]
+packages = ["atuin"]
+source_kind = "cargo-index"
+source_url = "sparse+https://index.crates.io/"
+mirror_url = "sparse+https://rsproxy.cn/index/"
+install_requires = ["cmake", "ninja", "pkg-config", "build-essential", "protobuf-compiler"]
+system_packages = ["libssl-dev"]
+
+[[rules]]
+targets = ["linux.dnf"]
+order = 20
+
+[rules.methods.dnf]
+packages = ["atuin"]
+source_kind = "default"
+
+[[rules]]
+targets = ["linux.pacman"]
+order = 20
+
+[rules.methods.pacman]
+packages = ["atuin"]
+source_kind = "default"
+
+[[rules]]
+targets = ["macos"]
+order = 20
+
+[rules.methods.brew]
+packages = ["atuin"]
+source_kind = "default"

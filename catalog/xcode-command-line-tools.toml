@@ -1,0 +1,6 @@
+[[rules]]
+targets = ["macos"]
+order = 0
+
+[rules.methods.xcode]
+source_kind = "default"

@@ -1,0 +1,7 @@
+[[rules]]
+targets = ["linux.dnf"]
+order = 20
+
+[rules.methods.dnf]
+packages = ["gawk"]
+source_kind = "default"

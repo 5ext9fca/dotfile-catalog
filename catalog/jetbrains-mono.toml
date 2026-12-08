@@ -1,0 +1,42 @@
+[[rules]]
+targets = ["linux.apt", "linux.dnf"]
+order = 20
+preferred_method = "script"
+environments = ["native"]
+
+[rules.methods.script]
+source_kind = "download"
+source_url = "https://raw.githubusercontent.com/getnf/getnf/main/getnf"
+shell = "bash"
+args = "-i JetBrainsMono"
+detect_dirs = ["home:.local/share/fonts/JetBrainsMono"]
+install_requires = ["curl", "tar", "xz", "fontconfig"]
+
+[rules.methods.manual]
+detect_files = ["home:.local/share/fonts/JetBrainsMonoNerdFont-Regular.ttf"]
+
+[[rules]]
+targets = ["linux.pacman"]
+order = 20
+environments = ["native"]
+
+[rules.methods.pacman]
+packages = ["ttf-jetbrains-mono-nerd"]
+source_kind = "default"
+
+[[rules]]
+targets = ["macos"]
+order = 20
+
+[rules.methods.cask]
+packages = ["font-jetbrains-mono-nerd-font"]
+source_kind = "default"
+
+[[rules]]
+targets = ["windows"]
+order = 20
+
+[rules.methods.winget]
+packages = ["DEVCOM.JetBrainsMonoNerdFont"]
+source_kind = "winget"
+source_repo = "winget"

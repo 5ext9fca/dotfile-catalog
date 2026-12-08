@@ -1,0 +1,7 @@
+[[rules]]
+targets = ["macos"]
+order = 20
+
+[rules.methods.brew]
+packages = ["antidote"]
+source_kind = "default"

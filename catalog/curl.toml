@@ -1,0 +1,23 @@
+[[rules]]
+targets = ["linux.dnf"]
+order = 5
+
+[rules.methods.dnf]
+packages = ["curl"]
+source_kind = "default"
+
+[[rules]]
+targets = ["linux.pacman"]
+order = 5
+
+[rules.methods.pacman]
+packages = ["curl"]
+source_kind = "default"
+
+[[rules]]
+targets = ["linux.apt"]
+order = 5
+
+[rules.methods.apt]
+packages = ["curl"]
+source_kind = "default"

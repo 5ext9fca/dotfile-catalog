@@ -1,0 +1,41 @@
+[[rules]]
+targets = ["linux.apt"]
+order = 20
+
+[rules.methods.apt]
+packages = ["cmake"]
+source_kind = "default"
+
+[[rules]]
+targets = ["linux.dnf"]
+order = 20
+
+[rules.methods.dnf]
+packages = ["cmake"]
+source_kind = "default"
+
+[[rules]]
+targets = ["linux.pacman"]
+order = 20
+
+[rules.methods.pacman]
+packages = ["cmake"]
+source_kind = "default"
+
+[[rules]]
+targets = ["macos"]
+order = 20
+
+[rules.methods.brew]
+packages = ["cmake"]
+source_kind = "default"
+
+[[rules]]
+targets = ["windows"]
+order = 40
+
+[rules.methods.winget]
+packages = ["Kitware.CMake"]
+source_kind = "winget"
+source_repo = "winget"
+detect_files = ["path:cmake.exe"]

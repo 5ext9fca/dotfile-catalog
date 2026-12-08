@@ -1,0 +1,40 @@
+[[rules]]
+targets = ["linux.apt"]
+order = 20
+
+[rules.methods.apt]
+packages = ["dotnet-sdk-10.0"]
+source_kind = "default"
+
+[[rules]]
+targets = ["linux.dnf"]
+order = 20
+
+[rules.methods.dnf]
+packages = ["dotnet-sdk-10.0"]
+source_kind = "default"
+
+[[rules]]
+targets = ["linux.pacman"]
+order = 20
+
+[rules.methods.pacman]
+packages = ["dotnet-sdk"]
+source_kind = "default"
+
+[[rules]]
+targets = ["macos"]
+order = 20
+
+[rules.methods.brew]
+packages = ["dotnet"]
+source_kind = "default"
+
+[[rules]]
+targets = ["windows"]
+order = 20
+
+[rules.methods.winget]
+packages = ["Microsoft.DotNet.SDK.10"]
+source_kind = "winget"
+source_repo = "winget"

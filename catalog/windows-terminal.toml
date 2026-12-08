@@ -1,0 +1,9 @@
+[[rules]]
+targets = ["windows"]
+order = 10
+
+[rules.methods.winget]
+packages = ["Microsoft.WindowsTerminal"]
+source_kind = "winget"
+source_repo = "winget"
+detect_files = ["path:wt.exe"]

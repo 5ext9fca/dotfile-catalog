@@ -1,0 +1,31 @@
+[[rules]]
+targets = ["linux.pacman"]
+order = 25
+
+[rules.methods.pacman]
+packages = ["rustup"]
+source_kind = "default"
+
+[[rules]]
+targets = ["macos"]
+order = 25
+
+[rules.methods.brew]
+packages = ["rustup"]
+source_kind = "default"
+
+[[rules]]
+targets = ["linux.apt"]
+order = 25
+
+[rules.methods.apt]
+packages = ["rustup"]
+source_kind = "default"
+
+[[rules]]
+targets = ["linux.dnf"]
+order = 25
+
+[rules.methods.dnf]
+packages = ["rustup"]
+source_kind = "default"

@@ -1,0 +1,41 @@
+[[rules]]
+targets = ["linux.apt"]
+order = 20
+
+[rules.methods.apt]
+packages = ["ninja-build"]
+source_kind = "default"
+
+[[rules]]
+targets = ["linux.dnf"]
+order = 20
+
+[rules.methods.dnf]
+packages = ["ninja-build"]
+source_kind = "default"
+
+[[rules]]
+targets = ["linux.pacman"]
+order = 20
+
+[rules.methods.pacman]
+packages = ["ninja"]
+source_kind = "default"
+
+[[rules]]
+targets = ["macos"]
+order = 20
+
+[rules.methods.brew]
+packages = ["ninja"]
+source_kind = "default"
+
+[[rules]]
+targets = ["windows"]
+order = 40
+
+[rules.methods.winget]
+packages = ["Ninja-build.Ninja"]
+source_kind = "winget"
+source_repo = "winget"
+detect_files = ["path:ninja.exe"]

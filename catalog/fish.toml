@@ -1,0 +1,31 @@
+[[rules]]
+targets = ["linux.apt"]
+order = 20
+
+[rules.methods.apt]
+packages = ["fish"]
+source_kind = "default"
+
+[[rules]]
+targets = ["linux.dnf"]
+order = 20
+
+[rules.methods.dnf]
+packages = ["fish"]
+source_kind = "default"
+
+[[rules]]
+targets = ["linux.pacman"]
+order = 20
+
+[rules.methods.pacman]
+packages = ["fish"]
+source_kind = "default"
+
+[[rules]]
+targets = ["macos"]
+order = 20
+
+[rules.methods.brew]
+packages = ["fish"]
+source_kind = "default"

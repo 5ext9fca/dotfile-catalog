@@ -1,0 +1,41 @@
+[[rules]]
+targets = ["linux.apt"]
+order = 20
+
+[rules.methods.apt]
+packages = ["texlive"]
+source_kind = "default"
+
+[[rules]]
+targets = ["linux.dnf"]
+order = 20
+
+[rules.methods.dnf]
+packages = ["texlive-scheme-basic"]
+source_kind = "default"
+
+[[rules]]
+targets = ["linux.pacman"]
+order = 20
+
+[rules.methods.pacman]
+packages = ["texlive-basic"]
+source_kind = "default"
+
+[[rules]]
+targets = ["macos"]
+order = 20
+
+[rules.methods.brew]
+packages = ["texlive"]
+source_kind = "default"
+
+[[rules]]
+targets = ["windows"]
+order = 40
+
+[rules.methods.texlive-iso]
+source_kind = "download"
+source_url = "https://mirrors.ctan.org/systems/texlive/Images/texlive.iso"
+mirror_url = "https://mirrors.tuna.tsinghua.edu.cn/CTAN/systems/texlive/Images/texlive.iso"
+detect_files = ["path:tlmgr.bat"]

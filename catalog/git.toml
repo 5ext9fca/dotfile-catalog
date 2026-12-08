@@ -1,0 +1,41 @@
+[[rules]]
+targets = ["linux.apt"]
+order = 20
+
+[rules.methods.apt]
+packages = ["git"]
+source_kind = "default"
+
+[[rules]]
+targets = ["linux.dnf"]
+order = 20
+
+[rules.methods.dnf]
+packages = ["git"]
+source_kind = "default"
+
+[[rules]]
+targets = ["linux.pacman"]
+order = 20
+
+[rules.methods.pacman]
+packages = ["git"]
+source_kind = "default"
+
+[[rules]]
+targets = ["windows"]
+order = 30
+preferred_method = "winget"
+
+[rules.methods.winget]
+packages = ["Git.Git"]
+source_kind = "winget"
+source_repo = "winget"
+detect_files = ["path:git.exe"]
+
+[rules.methods.manual]
+detect_files = ["program_files:Git/cmd/git.exe"]
+
+[[rules]]
+targets = ["macos"]
+requires = ["xcode-command-line-tools"]

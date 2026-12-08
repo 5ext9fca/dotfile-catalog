@@ -1,0 +1,41 @@
+[[rules]]
+targets = ["linux.apt"]
+order = 20
+
+[rules.methods.apt]
+packages = ["eza"]
+source_kind = "default"
+
+[[rules]]
+targets = ["linux.dnf"]
+order = 20
+
+[rules.methods.dnf]
+packages = ["eza"]
+source_kind = "default"
+
+[[rules]]
+targets = ["linux.pacman"]
+order = 20
+
+[rules.methods.pacman]
+packages = ["eza"]
+source_kind = "default"
+
+[[rules]]
+targets = ["macos"]
+order = 20
+
+[rules.methods.brew]
+packages = ["eza"]
+source_kind = "default"
+
+[[rules]]
+targets = ["windows"]
+order = 20
+
+[rules.methods.winget]
+packages = ["eza-community.eza"]
+source_kind = "winget"
+source_repo = "winget"
+detect_files = ["path:eza.exe"]

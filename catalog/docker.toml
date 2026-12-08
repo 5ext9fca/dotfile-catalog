@@ -1,0 +1,65 @@
+# Capture daemon settings only, not CLI credentials or runtime state.
+
+[[rules]]
+targets = ["linux.apt"]
+order = 30
+provides = "docker"
+wsl_provider = "windows-docker-desktop"
+environments = ["native"]
+
+[rules.methods.docker-ce]
+packages = ["docker-ce", "docker-ce-cli", "containerd.io", "docker-buildx-plugin", "docker-compose-plugin"]
+source_kind = "download"
+source_url = "https://download.docker.com/linux"
+system_packages = ["ca-certificates"]
+install_requires = ["curl"]
+
+[[rules]]
+targets = ["linux.dnf"]
+order = 30
+provides = "docker"
+wsl_provider = "windows-docker-desktop"
+environments = ["native"]
+
+[rules.methods.docker-ce]
+packages = ["docker-ce", "docker-ce-cli", "containerd.io", "docker-buildx-plugin", "docker-compose-plugin"]
+source_kind = "download"
+source_url = "https://download.docker.com/linux"
+install_requires = ["curl"]
+
+[[rules]]
+targets = ["linux.pacman"]
+order = 30
+provides = "docker"
+wsl_provider = "windows-docker-desktop"
+environments = ["native"]
+
+[rules.methods.pacman]
+packages = ["docker"]
+source_kind = "default"
+
+[[rules]]
+targets = ["macos"]
+order = 30
+provides = "docker"
+preferred_method = "cask"
+environments = ["native"]
+
+[rules.methods.cask]
+packages = ["docker-desktop"]
+source_kind = "default"
+detect_dirs = ["brew_prefix:Caskroom/docker-desktop", "applications:Docker.app"]
+
+[rules.methods.manual]
+detect_dirs = ["applications:Docker.app"]
+
+[[rules]]
+targets = ["windows"]
+order = 40
+provides = "docker"
+environments = ["native"]
+
+[rules.methods.winget]
+packages = ["Docker.DockerDesktop"]
+source_kind = "winget"
+source_repo = "winget"

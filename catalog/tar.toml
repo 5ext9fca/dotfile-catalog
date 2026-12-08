@@ -1,0 +1,17 @@
+[[rules]]
+targets = ["linux.apt"]
+order = 5
+environments = ["native"]
+
+[rules.methods.apt]
+packages = ["tar"]
+source_kind = "default"
+
+[[rules]]
+targets = ["linux.dnf"]
+order = 5
+environments = ["native"]
+
+[rules.methods.dnf]
+packages = ["tar"]
+source_kind = "default"

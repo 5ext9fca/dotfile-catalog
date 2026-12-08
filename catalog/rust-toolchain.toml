@@ -1,0 +1,10 @@
+# Do not capture credentials, downloaded packages or toolchain binaries.
+
+[[rules]]
+targets = ["linux.apt", "linux.dnf", "linux.pacman", "macos"]
+order = 30
+
+[rules.methods.rustup]
+packages = ["stable"]
+source_kind = "default"
+components = ["rustfmt", "rust-analyzer"]

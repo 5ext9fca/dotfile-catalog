@@ -1,0 +1,26 @@
+[[rules]]
+targets = ["linux.apt"]
+order = 15
+environments = ["native"]
+
+[rules.methods.apt]
+packages = ["fonts-noto-cjk"]
+source_kind = "default"
+
+[[rules]]
+targets = ["linux.dnf"]
+order = 15
+environments = ["native"]
+
+[rules.methods.dnf]
+packages = ["google-noto-sans-cjk-fonts"]
+source_kind = "default"
+
+[[rules]]
+targets = ["linux.pacman"]
+order = 15
+environments = ["native"]
+
+[rules.methods.pacman]
+packages = ["noto-fonts-cjk"]
+source_kind = "default"

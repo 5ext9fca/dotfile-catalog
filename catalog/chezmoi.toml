@@ -1,0 +1,7 @@
+[[rules]]
+targets = ["macos"]
+order = 20
+
+[rules.methods.brew]
+packages = ["chezmoi"]
+source_kind = "default"

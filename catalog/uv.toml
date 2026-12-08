@@ -1,0 +1,8 @@
+[[rules]]
+targets = ["macos"]
+order = 20
+
+[rules.methods.brew]
+packages = ["uv"]
+source_kind = "default"
+detect_files = ["path:uv"]

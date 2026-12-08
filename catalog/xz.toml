@@ -1,0 +1,17 @@
+[[rules]]
+targets = ["linux.apt"]
+order = 5
+environments = ["native"]
+
+[rules.methods.apt]
+packages = ["xz-utils"]
+source_kind = "default"
+
+[[rules]]
+targets = ["linux.dnf"]
+order = 5
+environments = ["native"]
+
+[rules.methods.dnf]
+packages = ["xz"]
+source_kind = "default"

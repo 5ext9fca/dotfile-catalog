@@ -1,0 +1,8 @@
+[[rules]]
+targets = ["macos"]
+order = 20
+
+[rules.methods.cask]
+packages = ["unity-hub"]
+source_kind = "default"
+detect_dirs = ["applications:Unity Hub.app"]

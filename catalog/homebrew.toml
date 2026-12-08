@@ -1,0 +1,9 @@
+[[rules]]
+targets = ["macos"]
+order = 1
+
+[rules.methods.homebrew]
+source_kind = "download"
+source_url = "https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh"
+mirror_url = "https://mirrors.ustc.edu.cn/misc/brew-install.sh"
+install_requires = ["xcode-command-line-tools"]

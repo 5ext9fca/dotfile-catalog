@@ -1,0 +1,38 @@
+[[rules]]
+targets = ["linux.apt", "linux.dnf"]
+order = 60
+environments = ["native"]
+
+[rules.methods.script]
+source_kind = "download"
+source_url = "https://tailscale.com/install.sh"
+shell = "sh"
+detect_files = ["path:tailscale"]
+install_requires = ["curl"]
+
+[[rules]]
+targets = ["linux.pacman"]
+order = 20
+environments = ["native"]
+
+[rules.methods.pacman]
+packages = ["tailscale"]
+source_kind = "default"
+
+[[rules]]
+targets = ["macos"]
+order = 20
+
+[rules.methods.cask]
+packages = ["tailscale-app"]
+source_kind = "default"
+
+[[rules]]
+targets = ["windows"]
+order = 40
+
+[rules.methods.winget]
+packages = ["Tailscale.Tailscale"]
+source_kind = "winget"
+source_repo = "winget"
+detect_files = ["path:tailscale.exe"]

@@ -1,0 +1,16 @@
+[[rules]]
+targets = ["macos"]
+order = 20
+
+[rules.methods.cask]
+packages = ["jetbrains-toolbox"]
+source_kind = "default"
+
+[[rules]]
+targets = ["windows"]
+order = 20
+
+[rules.methods.winget]
+packages = ["JetBrains.Toolbox"]
+source_kind = "winget"
+source_repo = "winget"

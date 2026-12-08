@@ -1,0 +1,40 @@
+[[rules]]
+targets = ["linux.apt"]
+order = 20
+
+[rules.methods.apt]
+packages = ["ruby"]
+source_kind = "default"
+
+[[rules]]
+targets = ["linux.dnf"]
+order = 20
+
+[rules.methods.dnf]
+packages = ["ruby"]
+source_kind = "default"
+
+[[rules]]
+targets = ["linux.pacman"]
+order = 20
+
+[rules.methods.pacman]
+packages = ["ruby"]
+source_kind = "default"
+
+[[rules]]
+targets = ["macos"]
+order = 20
+
+[rules.methods.brew]
+packages = ["ruby"]
+source_kind = "default"
+
+[[rules]]
+targets = ["windows"]
+order = 20
+
+[rules.methods.winget]
+packages = ["RubyInstallerTeam.Ruby.3.4"]
+source_kind = "winget"
+source_repo = "winget"

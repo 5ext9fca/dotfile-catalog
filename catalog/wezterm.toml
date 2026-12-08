@@ -1,0 +1,40 @@
+[[rules]]
+targets = ["linux.apt"]
+order = 50
+environments = ["native"]
+
+[rules.methods.apt-repository]
+packages = ["wezterm"]
+source_kind = "apt-repo"
+source_url = "https://apt.fury.io/wez/"
+key_url = "https://apt.fury.io/wez/gpg.key"
+keyring = "wezterm-fury.asc"
+system_packages = ["ca-certificates"]
+install_requires = ["curl"]
+
+[[rules]]
+targets = ["linux.dnf"]
+order = 50
+environments = ["native"]
+
+[rules.methods.dnf-copr]
+packages = ["wezterm"]
+source_kind = "copr"
+source_repo = "wezfurlong/wezterm-nightly"
+
+[[rules]]
+targets = ["linux.pacman"]
+order = 20
+environments = ["native"]
+
+[rules.methods.pacman]
+packages = ["wezterm"]
+source_kind = "default"
+
+[[rules]]
+targets = ["macos"]
+order = 20
+
+[rules.methods.cask]
+packages = ["wezterm"]
+source_kind = "default"

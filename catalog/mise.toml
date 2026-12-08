@@ -1,0 +1,42 @@
+[[rules]]
+targets = ["linux.apt"]
+order = 40
+
+[rules.methods.cargo]
+packages = ["mise"]
+source_kind = "cargo-index"
+source_url = "sparse+https://index.crates.io/"
+mirror_url = "sparse+https://rsproxy.cn/index/"
+install_requires = ["cmake", "ninja", "pkg-config", "build-essential"]
+system_packages = ["libssl-dev"]
+
+[[rules]]
+targets = ["linux.dnf"]
+order = 40
+
+[rules.methods.cargo]
+packages = ["mise"]
+source_kind = "cargo-index"
+source_url = "sparse+https://index.crates.io/"
+mirror_url = "sparse+https://rsproxy.cn/index/"
+install_requires = ["cmake", "ninja", "pkg-config", "gcc", "gcc-cpp"]
+system_packages = [
+    "openssl-devel", "perl-FindBin", "perl-IPC-Cmd", "perl-File-Compare",
+    "perl-File-Copy", "perl-Digest-SHA", "perl-Time-Piece",
+]
+
+[[rules]]
+targets = ["linux.pacman"]
+order = 20
+
+[rules.methods.pacman]
+packages = ["mise"]
+source_kind = "default"
+
+[[rules]]
+targets = ["macos"]
+order = 20
+
+[rules.methods.brew]
+packages = ["mise"]
+source_kind = "default"

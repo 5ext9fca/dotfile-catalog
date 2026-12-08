@@ -1,0 +1,32 @@
+[[rules]]
+targets = ["linux.dnf"]
+order = 20
+
+[rules.methods.dnf]
+packages = ["helix"]
+source_kind = "default"
+
+[[rules]]
+targets = ["linux.pacman"]
+order = 20
+
+[rules.methods.pacman]
+packages = ["helix"]
+source_kind = "default"
+
+[[rules]]
+targets = ["macos"]
+order = 20
+
+[rules.methods.brew]
+packages = ["helix"]
+source_kind = "default"
+
+[[rules]]
+targets = ["linux.apt"]
+order = 20
+
+[rules.methods.apt-or-snap]
+packages = ["helix", "hx"]
+source_kind = "default"
+fallback = "helix"

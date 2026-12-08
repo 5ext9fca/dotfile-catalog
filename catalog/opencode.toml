@@ -1,0 +1,20 @@
+[[rules]]
+targets = ["linux.apt", "linux.dnf", "linux.pacman"]
+order = 60
+
+[rules.methods.script]
+source_kind = "download"
+source_url = "https://opencode.ai/install"
+detect_files = ["path:opencode"]
+shell = "bash"
+args = "--no-modify-path"
+install_requires = ["curl"]
+
+[[rules]]
+targets = ["macos"]
+order = 60
+
+[rules.methods.brew]
+packages = ["anomalyco/tap/opencode"]
+source_kind = "default"
+detect_files = ["path:opencode"]

@@ -1,0 +1,7 @@
+[[rules]]
+targets = ["linux.apt"]
+order = 20
+
+[rules.methods.apt]
+packages = ["protobuf-compiler"]
+source_kind = "default"

@@ -1,0 +1,23 @@
+[[rules]]
+targets = ["linux.apt", "linux.dnf", "linux.pacman"]
+order = 20
+environments = ["native"]
+requires = ["fontconfig"]
+
+[rules.methods.font-download]
+source_kind = "download"
+source_url = "https://raw.githubusercontent.com/Kukuair/PingFang/0b6f60fd41089a4f7992ffadb6f17c54f8f5c349"
+font_family = "PingFang SC"
+font_files = ["PingFangSC-Ultralight.otf", "PingFangSC-Thin.otf", "PingFangSC-Light.otf", "PingFangSC-Regular.otf", "PingFangSC-Medium.otf", "PingFangSC-Semibold.otf"]
+install_requires = ["curl"]
+
+[[rules]]
+targets = ["windows"]
+order = 20
+environments = ["native"]
+
+[rules.methods.font-download]
+source_kind = "download"
+source_url = "https://raw.githubusercontent.com/Kukuair/PingFang/0b6f60fd41089a4f7992ffadb6f17c54f8f5c349"
+font_family = "PingFang SC"
+font_files = ["PingFangSC-Ultralight.otf", "PingFangSC-Thin.otf", "PingFangSC-Light.otf", "PingFangSC-Regular.otf", "PingFangSC-Medium.otf", "PingFangSC-Semibold.otf"]
